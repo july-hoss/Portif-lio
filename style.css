@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: bisque;
+    font-family: fantasy;
+}
+.titulo {
+align-content: center      ;
+background-color: rgb(255, 166, 166);
+display: flex;
+align-items: center;
+height: 100vn;
+justify-content: center;
+}
